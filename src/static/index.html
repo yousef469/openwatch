@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenWatch</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>OpenWatch</h1>
+      <div class="status-bar">
+        <span id="cam-status" class="status offline">Camera Offline</span>
+        <span id="rec-status" class="status idle">Standby</span>
+        <span id="notif-status" class="status">Notifications Off</span>
+      </div>
+    </header>
+
+    <main>
+      <div class="video-section">
+        <div class="video-wrapper">
+          <img id="video-feed" src="/video_feed" alt="Live feed">
+        </div>
+      </div>
+
+      <aside class="sidebar">
+        <div class="panel">
+          <h3>Now Detecting</h3>
+          <ul id="detection-list">
+            <li class="empty">Waiting for motion...</li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>Recent Events</h3>
+          <div id="event-gallery">
+            <p class="empty">No events captured yet</p>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

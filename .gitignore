@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+data/recordings/*
+data/snapshots/*
+!data/recordings/.gitkeep
+!data/snapshots/.gitkeep
+models/*.onnx
+*.db
+venv/
+.vscode/
+.idea/

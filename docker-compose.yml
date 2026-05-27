@@ -1,0 +1,16 @@
+services:
+  openwatch:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./.env:/app/.env
+      - /dev/video0:/dev/video0
+    devices:
+      - /dev/video0:/dev/video0
+    restart: unless-stopped
+    environment:
+      - CAMERA_SOURCE=${CAMERA_SOURCE:-0}
+      - CONFIDENCE_THRESHOLD=${CONFIDENCE_THRESHOLD:-0.5}
+      - NOTIFICATION_WEBHOOK_URL=${NOTIFICATION_WEBHOOK_URL:-}
